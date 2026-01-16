@@ -2,6 +2,16 @@
 
 Aplicación móvil desarrollada con Expo y React Native que replica pixel perfect el diseño de Figma de una pantalla de gestión de vehículos.
 
+## 📸 Capturas de pantalla
+
+### Diseño de Figma
+
+<img src="assets/images/figma-design.png" alt="Diseño de Figma" width="300"/>
+
+### Ejecución de la aplicación
+
+<img src="assets/images/app-execution.png" alt="Ejecución de la aplicación" width="300"/>
+
 ## 🚀 Tecnologías
 
 - **Expo SDK**: Última versión
